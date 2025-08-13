@@ -1,0 +1,30 @@
+<h2 i18n>Mon panier</h2>
+
+<ul *ngIf="cart.getItems().length; else empty">
+  <li *ngFor="let it of cart.getItems(); let i = index" class="cart-item">
+    <div>
+      <strong>{{ it.from }} → {{ it.to }}</strong>
+      <div i18n>
+        {{
+            it.class === 'first' ? 'Première Classe' :
+            it.class === 'second' ? 'Deuxième Classe' :
+            it.class === 'third' ? 'Troisième Classe' :
+            it.class
+        }}
+        </div>
+      <div i18n>Prix : {{ it.price }} XPF</div>
+    </div>
+    <div>
+      <button (click)="remove(i)" class="btn small" i18n>Supprimer</button>
+    </div>
+  </li>
+</ul>
+
+<ng-template #empty>
+  <p i18n>Votre panier est vide.</p>
+</ng-template>
+
+<div class="cart-footer" *ngIf="cart.getItems().length">
+  <p i18n>Total : {{ cart.getTotal() }} XPF</p>
+  <button (click)="clear()" class="btn" i18n>Vider le panier</button>
+</div>

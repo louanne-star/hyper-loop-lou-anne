@@ -1,0 +1,14 @@
+<h2 i18n>Nos lignes</h2>
+<p *ngIf="loading" i18n>Chargement…</p>
+<ul class="lines-list">
+  <li *ngFor="let line of lines" class="line-item">
+    <img *ngIf="line.image" [src]="line.image" alt="{{ line.from }} → {{ line.to }}" class="line-img" />
+    <div class="line-main">
+      <strong>{{ line.from }} → {{ line.to }}</strong>
+      <span class="meta" i18n>Distance</span>: {{ line.distance_km }} km
+    </div>
+    <div class="line-actions">
+      <a [routerLink]="['/line', line.id]" class="btn small" i18n>Voir détails</a>
+    </div>
+  </li>
+</ul>

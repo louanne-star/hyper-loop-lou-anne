@@ -1,0 +1,43 @@
+<a [routerLink]="'/lines'" class="btn btn-outline" style="margin-bottom:18px;" i18n>← Retour à la liste des lignes</a>
+
+<div class="line-detail-layout">
+  <div class="line-detail-main">
+    <h2 *ngIf="line">{{ line.from }} → {{ line.to }}</h2>
+    <img *ngIf="line?.image" [src]="line.image" alt="{{ line.from }} → {{ line.to }}" class="line-img-large" style="margin-bottom:18px;" />
+    <p *ngIf="line" i18n>Distance : {{ line.distance_km }} km</p>
+    <div *ngIf="priceInfo">
+      <label i18n>Choisir la classe :</label>
+      <select [(ngModel)]="selectedClass" aria-label="Classe">
+        <option value="first" i18n>Première</option>
+        <option value="second" i18n>Deuxième</option>
+        <option value="third" i18n>Troisième</option>
+      </select>
+      <p i18n class="price"> Prix : {{ calcPrice() }} XPF</p>
+      <button (click)="addToCart()" class="btn" i18n>Ajouter au panier</button>
+    </div>
+  </div>
+  <div class="line-detail-schedule">
+    <h3 i18n>Horaires de départ pour cette ligne</h3>
+    <table class="line-schedule-table" *ngIf="departures.length">
+      <thead>
+        <tr>
+          <th i18n>Commune</th>
+          <th i18n>Destination</th>
+          <th i18n>Heure</th>
+          <th i18n>Type</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let dep of departures">
+          <td>{{ dep.commune }}</td>
+          <td>{{ dep.destination }}</td>
+          <td>{{ dep.time }}</td>
+          <td>{{ dep.type }}</td>
+        </tr>
+      </tbody>
+    </table>
+    <div *ngIf="!departures.length" style="margin-top:12px;">
+      <em i18n>Aucun horaire trouvé pour cette ligne.</em>
+    </div>
+  </div>
+</div>

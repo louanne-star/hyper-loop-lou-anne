@@ -1,0 +1,5 @@
+[
+  { "name": "Première Classe", "desc": "Sièges confortables, repas inclus", "image": "assets/images/1er.jpg" },
+  { "name": "Deuxième Classe", "desc": "Bon confort à prix abordable", "image": "assets/images/2eme.jpg" },
+  { "name": "Troisième Classe", "desc": "Simple et économique", "image": "assets/images/3eme.jpg" }
+]  

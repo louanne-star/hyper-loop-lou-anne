@@ -1,0 +1,8 @@
+<h2 i18n>Nos classes</h2>
+<div class="classes-grid">
+  <div class="class-card" *ngFor="let c of classes">
+    <img *ngIf="c.image" [src]="c.image" [alt]="c.name" class="line-img-large" style="margin-bottom:12px;" />
+    <h3>{{ c.name }}</h3>
+    <p>{{ c.desc }}</p>
+  </div>
+</div>

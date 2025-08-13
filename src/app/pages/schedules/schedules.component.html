@@ -1,0 +1,48 @@
+<div class="schedules-container">
+  <h1>Horaires de départ</h1>
+  
+  <div class="commune-selector">
+    <label for="commune-select">Sélectionner une commune :</label>
+    <select id="commune-select" [(ngModel)]="selectedCommune" (change)="selectCommune(selectedCommune)" 
+            *ngIf="false" class="commune-dropdown">
+      <option *ngFor="let commune of communes" [value]="commune">{{commune}}</option>
+    </select>
+    
+    <div class="commune-buttons">
+      <button *ngFor="let commune of communes" 
+              [class.active]="selectedCommune === commune"
+              (click)="selectCommune(commune)"
+              class="commune-btn">
+        {{commune}}
+      </button>
+    </div>
+  </div>
+
+  <div class="current-commune">
+    <h2>Horaires au départ de : {{selectedCommune}}</h2>
+  </div>
+
+  <div class="schedules-list" *ngIf="schedules$ | async as schedules">
+    <div class="schedule-item" *ngFor="let departure of getDeparturesForCommune(schedules, selectedCommune)">
+      <div class="schedule-card">
+        <div class="line-info">
+          <span class="line-number">{{departure.line}}</span>
+          <span class="destination">{{departure.destination}}</span>
+        </div>
+        <div class="time-info">
+          <span class="departure-time">{{departure.time}}</span>
+          <span class="type-badge" [class.express]="departure.type === 'Express'">
+            {{departure.type}}
+          </span>
+        </div>
+        <div class="status" *ngIf="isNextDeparture(departure.time)">
+          <span class="next-badge">Prochain départ</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="no-departures" *ngIf="getDeparturesForCommune(schedules, selectedCommune).length === 0">
+      <p>Aucun départ prévu pour {{selectedCommune}}</p>
+    </div>
+  </div>
+</div>

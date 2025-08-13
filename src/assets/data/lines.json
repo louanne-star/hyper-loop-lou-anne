@@ -1,0 +1,82 @@
+[
+  {
+    "id": "L1",
+    "from": "Nouméa",
+    "to": "Dumbéa",
+    "distance_km": 19,
+    "stops": ["Nouméa", "Magenta", "Dumbéa Centre", "Dumbéa"],
+    "image": "assets/images/l1.png"
+  },
+  {
+    "id": "L2",
+    "from": "Nouméa",
+    "to": "Le Mont-Dore",
+    "distance_km": 20,
+    "stops": ["Nouméa", "Magenta", "Le Mont-Dore"],
+    "image": "assets/images/l2.png"
+  },
+  {
+    "id": "L3",
+    "from": "Nouméa",
+    "to": "Païta",
+    "distance_km": 30,
+    "stops": ["Nouméa", "Dumbéa", "Païta Centre", "Païta"],
+    "image": "assets/images/l3.png"
+  },
+  {
+    "id": "L4",
+    "from": "Nouméa",
+    "to": "Bourail",
+    "distance_km": 130,
+    "stops": ["Nouméa", "Païta", "Bourail Centre", "Bourail"],
+    "image": "assets/images/l4.png"
+  },
+  {
+    "id": "L5",
+    "from": "Nouméa",
+    "to": "Poindimié",
+    "distance_km": 210,
+    "stops": ["Nouméa", "Bourail", "Poindimié Centre", "Poindimié"],
+    "image": "assets/images/l5.png"
+  },
+  {
+    "id": "L6",
+    "from": "Nouméa",
+    "to": "Koné",
+    "distance_km": 170,
+    "stops": ["Nouméa", "Bourail", "Koné Centre", "Koné"],
+    "image": "assets/images/l6.png"
+  },
+  {
+    "id": "L7",
+    "from": "Nouméa",
+    "to": "Koumac",
+    "distance_km": 250,
+    "stops": ["Nouméa", "Koné", "Koumac Centre", "Koumac"],
+    "image": "assets/images/l7.png"
+  },
+  {
+    "id": "L8",
+    "from": "Nouméa",
+    "to": "Lifou",
+    "distance_km": 300,
+    "stops": ["Nouméa", "Bourail", "Poindimié", "Lifou"],
+    "image": "assets/images/l8.png"
+  },
+  {
+    "id": "L9",
+    "from": "Nouméa",
+    "to": "Maré",
+    "distance_km": 280,
+    "stops": ["Nouméa", "Bourail", "Poindimié", "Maré"],
+    "image": "assets/images/l9.png"
+  },
+  {
+    "id": "L10",
+    "from": "Nouméa",
+    "to": "Île-des-Pins",
+    "distance_km": 120,
+    "stops": ["Nouméa", "Île-des-Pins"],
+    "image": "assets/images/l10.png"
+  }
+]

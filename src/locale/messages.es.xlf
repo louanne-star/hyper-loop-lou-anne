@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en-US" datatype="plaintext" original="ng2.template">
+    <body>
+      <trans-unit id="3807559176829538012" datatype="html">
+        <source>Hyperloop Lou-Anne</source>
+        <target state="final">Hyperloop Lou-Anne</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/header/header.component.html</context>
+          <context context-type="linenumber">3,4</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4299117173744494797" datatype="html">
+        <source>Transport rapide — Nouvelle-Calédonie</source>
+        <target state="final">Transporte rápido — Nueva Caledonia</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/header/header.component.html</context>
+          <context context-type="linenumber">4,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3476583629594890489" datatype="html">
+        <source>Accueil</source>
+        <target state="final">Inicio</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/header/header.component.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4476973214848392027" datatype="html">
+        <source>Lignes</source>
+        <target state="final">Líneas</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/header/header.component.html</context>
+          <context context-type="linenumber">8,9</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1956073378030411818" datatype="html">
+        <source>Classes</source>
+        <target state="final">Clases</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/header/header.component.html</context>
+          <context context-type="linenumber">9,10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="4123744616703386227" datatype="html">
+        <source>Panier</source>
+        <target state="final">Carrito</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/components/header/header.component.html</context>
+          <context context-type="linenumber">10,11</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6834360127963464847" datatype="html">
+        <source>Mon panier</source>
+        <target state="final">Mi carrito</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/cart/cart.component.html</context>
+          <context context-type="linenumber">1,3</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7708270344948043036" datatype="html">
+        <source> <x id="INTERPOLATION" equiv-text="{{
+            it.class === &apos;first&apos; ? &apos;Première Classe&apos; :
+            it.class === &apos;second&apos; ? &apos;Deuxième Classe&apos; :
+            it.class === &apos;third&apos; ? &apos;Troisième Classe&apos; :
+            it.class
+        }}"/> </source>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/cart/cart.component.html</context>
+          <context context-type="linenumber">8,15</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1639752948183172439" datatype="html">
+        <source>Prix : <x id="INTERPOLATION" equiv-text="{{ it.price }}"/> XPF</source>
+        <target state="final">Precio : <x id="INTERPOLATION" equiv-text="{{ it.price }}"/> XPF</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/cart/cart.component.html</context>
+          <context context-type="linenumber">15,16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="180879386399550529" datatype="html">
+        <source>Supprimer</source>
+        <target state="final">Eliminar</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/cart/cart.component.html</context>
+          <context context-type="linenumber">18,19</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6403075650144550602" datatype="html">
+        <source>Votre panier est vide.</source>
+        <target state="final">Su carrito está vacío.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/cart/cart.component.html</context>
+          <context context-type="linenumber">24,25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="5887790361781491858" datatype="html">
+        <source>Total : <x id="INTERPOLATION" equiv-text="{{ cart.getTotal() }}"/> XPF</source>
+        <target state="final">Total : <x id="INTERPOLATION" equiv-text="{{ cart.getTotal() }}"/> XPF</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/cart/cart.component.html</context>
+          <context context-type="linenumber">28,29</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2203563724503749675" datatype="html">
+        <source>Vider le panier</source>
+        <target state="final">Vaciar el carrito</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/cart/cart.component.html</context>
+          <context context-type="linenumber">29,30</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6395936232189121511" datatype="html">
+        <source>Passer commande</source>
+        <target state="final">Realizar pedido</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/cart/cart.component.html</context>
+          <context context-type="linenumber">30,31</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3993221647554824776" datatype="html">
+        <source>Nos classes</source>
+        <target state="final">Nuestras clases</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/classes/classes.component.html</context>
+          <context context-type="linenumber">1,2</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="2201374141897034820" datatype="html">
+        <source>Le projet Hyperloop Néo-Calédonien</source>
+        <target state="final">El proyecto Hyperloop Néo-Calédonien</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/home.component.html</context>
+          <context context-type="linenumber">2,3</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6029505729895467560" datatype="html">
+        <source>Notre réseau propose des trajets rapides, sûrs et confortables à travers la Nouvelle-Calédonie.</source>
+        <target state="final">Nuestra red ofrece trayectos rápidos, seguros y cómodos a través de Nueva Caledonia.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/home.component.html</context>
+          <context context-type="linenumber">3,5</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7172586697846486084" datatype="html">
+        <source>Voir les lignes</source>
+        <target state="final">Ver las líneas</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/home.component.html</context>
+          <context context-type="linenumber">6,7</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="73630191024574252" datatype="html">
+        <source>Découvrir les classes</source>
+        <target state="final">Descubrir las clases</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/home/home.component.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1982217182602806371" datatype="html">
+        <source>← Retour à la liste des lignes</source>
+        <target state="final">← Volver a la lista de líneas</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/line-detail/line-detail.component.html</context>
+          <context context-type="linenumber">1,3</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7286758652501650816" datatype="html">
+        <source>Distance : <x id="INTERPOLATION" equiv-text="{{ line.distance_km }}"/> km</source>
+        <target state="final">Distancia : <x id="INTERPOLATION" equiv-text="{{ line.distance_km }}"/> km</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/line-detail/line-detail.component.html</context>
+          <context context-type="linenumber">7,8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="470308717220148988" datatype="html">
+        <source>Choisir la classe :</source>
+        <target state="final">Elegir la clase :</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/line-detail/line-detail.component.html</context>
+          <context context-type="linenumber">9,10</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6348337751006487295" datatype="html">
+        <source>Première</source>
+        <target state="final">Primera</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/line-detail/line-detail.component.html</context>
+          <context context-type="linenumber">11,12</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6635100732124549760" datatype="html">
+        <source>Deuxième</source>
+        <target state="final">Segunda</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/line-detail/line-detail.component.html</context>
+          <context context-type="linenumber">12,13</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="771637132412527987" datatype="html">
+        <source>Troisième</source>
+        <target state="final">Tercera</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/line-detail/line-detail.component.html</context>
+          <context context-type="linenumber">13,14</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="3274179735600318750" datatype="html">
+        <source> Prix : <x id="INTERPOLATION" equiv-text="{{ calcPrice() }}"/> XPF</source>
+        <target state="final"> Precio : <x id="INTERPOLATION" equiv-text="{{ calcPrice() }}"/> XPF</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/line-detail/line-detail.component.html</context>
+          <context context-type="linenumber">15,16</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6492937435856655320" datatype="html">
+        <source>Ajouter au panier</source>
+        <target state="final">Añadir al carrito</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/line-detail/line-detail.component.html</context>
+          <context context-type="linenumber">16,17</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="7828739929670543574" datatype="html">
+        <source>Horaires de départ pour cette ligne</source>
+        <target state="final">Horarios de salida para esta línea</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/line-detail/line-detail.component.html</context>
+          <context context-type="linenumber">20,21</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6833210012021463248" datatype="html">
+        <source>Commune</source>
+        <target state="final">Comuna</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/line-detail/line-detail.component.html</context>
+          <context context-type="linenumber">24,25</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1866048779551574162" datatype="html">
+        <source>Destination</source>
+        <target state="final">Destino</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/line-detail/line-detail.component.html</context>
+          <context context-type="linenumber">25,26</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8312382490038553501" datatype="html">
+        <source>Heure</source>
+        <target state="final">Hora</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/line-detail/line-detail.component.html</context>
+          <context context-type="linenumber">26,27</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8650499415827640724" datatype="html">
+        <source>Type</source>
+        <target state="final">Tipo</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/line-detail/line-detail.component.html</context>
+          <context context-type="linenumber">27,28</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6925396627161755528" datatype="html">
+        <source>Aucun horaire trouvé pour cette ligne.</source>
+        <target state="final">No se encontraron horarios para esta línea.</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/line-detail/line-detail.component.html</context>
+          <context context-type="linenumber">40,41</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="added" datatype="html">
+        <source>Ajouté au panier</source>
+        <target state="final">Añadido al carrito</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/line-detail/line-detail.component.ts</context>
+          <context context-type="linenumber">75</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="8805845380337386188" datatype="html">
+        <source>Nos lignes</source>
+        <target state="final">Nuestras líneas</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/lines/lines.component.html</context>
+          <context context-type="linenumber">1,2</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="6081697647486005114" datatype="html">
+        <source>Chargement…</source>
+        <target state="final">Cargando…</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/lines/lines.component.html</context>
+          <context context-type="linenumber">2,3</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="1779552786277618671" datatype="html">
+        <source>Distance</source>
+        <target state="final">Distancia</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/lines/lines.component.html</context>
+          <context context-type="linenumber">8</context>
+        </context-group>
+      </trans-unit>
+      <trans-unit id="661532228868612650" datatype="html">
+        <source>Voir détails</source>
+        <target state="final">Ver detalles</target>
+        <context-group purpose="location">
+          <context context-type="sourcefile">src/app/pages/lines/lines.component.html</context>
+          <context context-type="linenumber">11,12</context>
+        </context-group>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,116 @@
+[
+  {
+    "commune": "Nouméa",
+    "departures": [
+      { "line": "L1", "destination": "Dumbéa", "time": "06:00", "type": "Express" },
+      { "line": "L1", "destination": "Dumbéa", "time": "06:30", "type": "Normal" },
+      { "line": "L1", "destination": "Dumbéa", "time": "07:00", "type": "Express" },
+      { "line": "L1", "destination": "Dumbéa", "time": "07:30", "type": "Normal" },
+      { "line": "L1", "destination": "Dumbéa", "time": "08:00", "type": "Express" },
+      { "line": "L2", "destination": "Le Mont-Dore", "time": "06:15", "type": "Express" },
+      { "line": "L2", "destination": "Le Mont-Dore", "time": "06:45", "type": "Normal" },
+      { "line": "L2", "destination": "Le Mont-Dore", "time": "07:15", "type": "Express" },
+      { "line": "L2", "destination": "Le Mont-Dore", "time": "07:45", "type": "Normal" },
+      { "line": "L3", "destination": "Païta", "time": "06:00", "type": "Express" },
+      { "line": "L3", "destination": "Païta", "time": "06:45", "type": "Normal" },
+      { "line": "L3", "destination": "Païta", "time": "07:30", "type": "Express" },
+      { "line": "L4", "destination": "Bourail", "time": "07:00", "type": "Express" },
+      { "line": "L4", "destination": "Bourail", "time": "09:00", "type": "Normal" },
+      { "line": "L5", "destination": "Poindimié", "time": "08:00", "type": "Express" },
+      { "line": "L6", "destination": "Koné", "time": "07:30", "type": "Express" },
+      { "line": "L7", "destination": "Koumac", "time": "08:30", "type": "Express" },
+      { "line": "L8", "destination": "Lifou", "time": "09:00", "type": "Express" },
+      { "line": "L9", "destination": "Maré", "time": "09:30", "type": "Express" },
+      { "line": "L10", "destination": "Île-des-Pins", "time": "08:00", "type": "Express" }
+    ]
+  },
+  {
+    "commune": "Dumbéa",
+    "departures": [
+      { "line": "L1", "destination": "Nouméa", "time": "06:15", "type": "Express" },
+      { "line": "L1", "destination": "Nouméa", "time": "06:45", "type": "Normal" },
+      { "line": "L1", "destination": "Nouméa", "time": "07:15", "type": "Express" },
+      { "line": "L1", "destination": "Nouméa", "time": "07:45", "type": "Normal" },
+      { "line": "L1", "destination": "Nouméa", "time": "08:15", "type": "Express" },
+      { "line": "L3", "destination": "Païta", "time": "07:00", "type": "Normal" },
+      { "line": "L3", "destination": "Païta", "time": "08:30", "type": "Express" }
+    ]
+  },
+  {
+    "commune": "Païta",
+    "departures": [
+      { "line": "L3", "destination": "Nouméa", "time": "06:30", "type": "Express" },
+      { "line": "L3", "destination": "Nouméa", "time": "07:15", "type": "Normal" },
+      { "line": "L3", "destination": "Nouméa", "time": "08:00", "type": "Express" },
+      { "line": "L3", "destination": "Nouméa", "time": "08:45", "type": "Normal" },
+      { "line": "L4", "destination": "Bourail", "time": "07:30", "type": "Express" },
+      { "line": "L4", "destination": "Bourail", "time": "09:30", "type": "Normal" }
+    ]
+  },
+  {
+    "commune": "Bourail",
+    "departures": [
+      { "line": "L4", "destination": "Nouméa", "time": "08:00", "type": "Express" },
+      { "line": "L4", "destination": "Nouméa", "time": "10:00", "type": "Normal" },
+      { "line": "L4", "destination": "Nouméa", "time": "14:00", "type": "Express" },
+      { "line": "L5", "destination": "Poindimié", "time": "09:00", "type": "Express" },
+      { "line": "L6", "destination": "Koné", "time": "10:30", "type": "Express" }
+    ]
+  },
+  {
+    "commune": "Le Mont-Dore",
+    "departures": [
+      { "line": "L2", "destination": "Nouméa", "time": "06:30", "type": "Express" },
+      { "line": "L2", "destination": "Nouméa", "time": "07:00", "type": "Normal" },
+      { "line": "L2", "destination": "Nouméa", "time": "07:30", "type": "Express" },
+      { "line": "L2", "destination": "Nouméa", "time": "08:00", "type": "Normal" },
+      { "line": "L2", "destination": "Nouméa", "time": "08:30", "type": "Express" }
+    ]
+  },
+  {
+    "commune": "Koné",
+    "departures": [
+      { "line": "L6", "destination": "Nouméa", "time": "08:00", "type": "Express" },
+      { "line": "L6", "destination": "Nouméa", "time": "10:00", "type": "Normal" },
+      { "line": "L6", "destination": "Nouméa", "time": "14:00", "type": "Express" },
+      { "line": "L7", "destination": "Koumac", "time": "09:00", "type": "Express" }
+    ]
+  },
+  {
+    "commune": "Koumac",
+    "departures": [
+      { "line": "L7", "destination": "Nouméa", "time": "07:00", "type": "Express" },
+      { "line": "L7", "destination": "Nouméa", "time": "09:00", "type": "Normal" },
+      { "line": "L7", "destination": "Nouméa", "time": "15:00", "type": "Express" }
+    ]
+  },
+  {
+    "commune": "Poindimié",
+    "departures": [
+      { "line": "L5", "destination": "Nouméa", "time": "07:00", "type": "Express" },
+      { "line": "L5", "destination": "Nouméa", "time": "09:00", "type": "Normal" },
+      { "line": "L5", "destination": "Nouméa", "time": "16:00", "type": "Express" }
+    ]
+  },
+  {
+    "commune": "Lifou",
+    "departures": [
+      { "line": "L8", "destination": "Nouméa", "time": "10:00", "type": "Express" },
+      { "line": "L8", "destination": "Nouméa", "time": "16:00", "type": "Express" }
+    ]
+  },
+  {
+    "commune": "Maré",
+    "departures": [
+      { "line": "L9", "destination": "Nouméa", "time": "11:00", "type": "Express" },
+      { "line": "L9", "destination": "Nouméa", "time": "17:00", "type": "Express" }
+    ]
+  },
+  {
+    "commune": "Île-des-Pins",
+    "departures": [
+      { "line": "L10", "destination": "Nouméa", "time": "09:00", "type": "Express" },
+      { "line": "L10", "destination": "Nouméa", "time": "15:00", "type": "Express" }
+    ]
+  }
+]

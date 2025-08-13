@@ -1,0 +1,167 @@
+.schedules-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.commune-selector {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.commune-selector label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #555;
+}
+
+.commune-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.commune-btn {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  background-color: #f8f9fa;
+  color: #333;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 14px;
+}
+
+.commune-btn:hover {
+  background-color: #e9ecef;
+  transform: translateY(-1px);
+}
+
+.commune-btn.active {
+  background-color: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.current-commune {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.current-commune h2 {
+  color: #007bff;
+  font-size: 24px;
+}
+
+.schedules-list {
+  margin-top: 20px;
+}
+
+.schedule-item {
+  margin-bottom: 15px;
+}
+
+.schedule-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.schedule-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.line-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.line-number {
+  background-color: #007bff;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.destination {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+}
+
+.time-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.departure-time {
+  font-size: 20px;
+  font-weight: bold;
+  color: #28a745;
+}
+
+.type-badge {
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.type-badge.express {
+  background-color: #dc3545;
+  color: white;
+}
+
+.type-badge.normal {
+  background-color: #6c757d;
+  color: white;
+}
+
+.next-badge {
+  background-color: #ffc107;
+  color: #212529;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.no-departures {
+  text-align: center;
+  padding: 40px;
+  color: #666;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .commune-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .commune-btn {
+    width: 200px;
+  }
+  
+  .schedule-card {
+    padding: 15px;
+  }
+}
